@@ -13,7 +13,7 @@
 
 **[Download Dusty for Mac](https://dusty.agentik-os.com/download)** · [All releases](https://github.com/agentik-os/dusty-releases/releases) · [Website](https://dusty.agentik-os.com/)
 
-macOS 15.4 or later, Apple silicon and Intel. Signed with Developer ID and notarized by Apple. A free Dusty account is required. Current build: 1.0 (710), beta.
+macOS 15.4 or later, Apple silicon and Intel. Signed with Developer ID and notarized by Apple. A free Dusty account is required. Current build: 1.0 (723), beta.
 
 ## What Dusty does
 
