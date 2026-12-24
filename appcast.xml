@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Dusty</title>
+    <link>https://github.com/agentik-os/dusty-releases</link>
+    <item>
+      <title>Dusty 1.0 (1190)</title>
+      <pubDate>Thu, 24 Dec 2026 19:23:55 -0000</pubDate>
+      <sparkle:version>1190</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/agentik-os/dusty-releases/releases/download/dusty-1190/Dusty-1.0-1190.zip" sparkle:edSignature="DoXEs5mmcr2ltXzgf9a7i7/UQ2Hq2bU534dWhSscUlohLQiQ9EZYzPTfCGCDQhUHbYVxibKV6ock5t2rEdHOAQ==" length="274492524" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>

@@ -564,27 +564,36 @@ Small packages that anyone can write. Dusty includes none.
 - **Review before it runs**: See the addresses and the permissions first. A changed file turns the plugin off.
 - **Manage plugins**: Add, reload, open the folder or move one to the Trash.
 
-`Behind a setting` means that it is off until you turn it on. This list describes build 1.0 (723).
+`Behind a setting` means that it is off until you turn it on. This list describes build 1.0 (1190).
 
 ## Install
 
-1. [Download Dusty](https://dusty.agentik-os.com/download). Quit Dusty if it is open, open the disk image and drag Dusty to Applications.
+1. [Download Dusty](https://dusty.agentik-os.com/download). Quit Dusty if it is open, open the disk image and drag Dusty to Applications. If macOS says that Dusty is in use, press Option-Command-Escape, choose Dusty, click Force Quit, and replace it again.
 2. Open it and sign in with a free Dusty account, which is required. macOS may ask you to confirm the first launch.
 3. Connect the music services you use.
 
-macOS 15.4 or later, Apple silicon and Intel. Signed with Developer ID and notarized by Apple. Current build: 1.0 (723), beta.
+macOS 15.4 or later, Apple silicon and Intel. Signed with Developer ID and notarized by Apple. Current build: 1.0 (1190), beta.
 
-If macOS cannot verify the app, stop and check your download. Keep Gatekeeper enabled. SHA-256 of `Dusty-1.0-723-universal.dmg`:
+If macOS cannot verify the app, stop and check your download. Keep Gatekeeper enabled. SHA-256 of `Dusty-1.0-1190-universal.dmg`:
 
 ```
-e50f19d53b370e2af88203512362d272f53776242e2add5caf5cb6595b95fb9c
+de69e53a0a6f0f3f045abb42745234ff3360d47f42fc5eb9a44cbf191b4ca949
 ```
 
 Limits of this build:
 
-- It does not update itself. Download the next version by hand, and keep a backup before you replace a build.
+- It updates itself. If you have an earlier build, replace it once by hand.
+- YouTube can refuse to play a video without a YouTube account. Dusty then shows the reason and a Sign In button.
 - It was tested on Apple silicon with macOS 27.2.1. It has not been tested on an Intel Mac or on older macOS versions.
 - The AI features need a Claude Code or Codex subscription, or a free local model.
+
+## New since 723
+
+- Music plays on first launch in Europe without a YouTube account.
+- When YouTube refuses a video without an account, Dusty shows the reason and a Sign In button instead of a black picture.
+- A new loading screen, with one line and one number.
+- Dusty updates itself from this version on.
+- Dusty closes again after DIGGER's scheduled work.
 
 ## New since 710
 
