@@ -4,12 +4,12 @@
     <title>Dusty</title>
     <link>https://github.com/agentik-os/dusty-releases</link>
     <item>
-      <title>Dusty 1.0 (1190)</title>
-      <pubDate>Thu, 24 Dec 2026 19:23:55 -0000</pubDate>
-      <sparkle:version>1190</sparkle:version>
+      <title>Dusty 1.0 (1270)</title>
+      <pubDate>Tue, 29 Dec 2026 17:27:19 -0000</pubDate>
+      <sparkle:version>1270</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/agentik-os/dusty-releases/releases/download/dusty-1190/Dusty-1.0-1190.zip" sparkle:edSignature="DoXEs5mmcr2ltXzgf9a7i7/UQ2Hq2bU534dWhSscUlohLQiQ9EZYzPTfCGCDQhUHbYVxibKV6ock5t2rEdHOAQ==" length="274492524" type="application/octet-stream"/>
+      <enclosure url="https://github.com/agentik-os/dusty-releases/releases/download/dusty-1270/Dusty-1.0-1270.zip" sparkle:edSignature="lmYOMWBXym8VzUbGNYO1yNH34yYcudT5RifiQ+zEEOMx1PVybBQmIBHYI+8LvTuAd/KqxlN4JnrgPWLYWs+9BA==" length="276535682" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

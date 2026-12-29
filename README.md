@@ -572,12 +572,12 @@ Small packages that anyone can write. Dusty includes none.
 2. Open it and sign in with a free Dusty account, which is required. macOS may ask you to confirm the first launch.
 3. Connect the music services you use.
 
-macOS 15.4 or later, Apple silicon and Intel. Signed with Developer ID and notarized by Apple. Current build: 1.0 (1190), beta.
+macOS 15.4 or later, Apple silicon and Intel. Signed with Developer ID and notarized by Apple. Current build: 1.0 (1270), beta.
 
-If macOS cannot verify the app, stop and check your download. Keep Gatekeeper enabled. SHA-256 of `Dusty-1.0-1190-universal.dmg`:
+If macOS cannot verify the app, stop and check your download. Keep Gatekeeper enabled. SHA-256 of `Dusty-1.0-1270-universal.dmg`:
 
 ```
-de69e53a0a6f0f3f045abb42745234ff3360d47f42fc5eb9a44cbf191b4ca949
+bc275e09bc7183a7893c4f4698961829b4599d80d174cecb2652cb745e7d48b2
 ```
 
 Limits of this build:
